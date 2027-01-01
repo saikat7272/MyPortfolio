@@ -1,1 +1,1 @@
-link : https://myportfolio-psi-ochre.vercel.app
+link : https://shoikot-portfolio.vercel.app/
